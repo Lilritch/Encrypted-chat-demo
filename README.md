@@ -109,13 +109,3 @@ The local `keys/` folder is intentionally ignored by git:
 keys/
 ```
 
-## Screenshots To Include
-
-Good screenshots for the project:
-
-1. Server running and waiting for connections.
-2. Bob connected.
-3. Alice connected and showing Bob online.
-4. Alice sending an encrypted message to Bob.
-5. Bob receiving and decrypting Alice's message.
-6. Server showing `[ENCRYPTED - server cannot read]`.
