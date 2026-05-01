@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+
+# Local generated keys. Public keys are safe to share, but keep demo keys local
+# so the repo never accidentally publishes private credentials.
+keys/
+
+# OS/editor files
+.DS_Store
+.vscode/
+.idea/
+
